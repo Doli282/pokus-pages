@@ -1,0 +1,129 @@
+<!-- Preambule, která definuje, že dokument je napsán v jazyce HTML verze 5 -->
+<!DOCTYPE html>
+<!-- Kořenová značka obalující celý dokument; lang="cs-cz" určuje jazyk obsahu -->
+<html lang="cs-cz">
+<!-- metadata, která se nezobrazují -->
+<head>
+    <!-- Definice znakové sady a naškálování obrazovky, anotace stránky a autor -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta name="description" content="Informace o šachovém kroužku na gymnáziu Praha.">
+    <meta name="author" content="Lukáš Dolanský">
+    <!-- Název, který se zobrazuje na kartě prohlížeče -->
+    <title>Šachový kroužek na gymnáziu</title>
+</head>
+<!-- obsah, který vidí uživatelé -->
+<body>
+    <header>
+        <!-- Nadpis první (nejdůležitější) úrovně -->
+        <h1>Šachový kroužek</h1>
+        <!-- odstavec (paragraf) s textem -->
+        <p>Rozvíjej svou strategii, logiku, trpělivost a soustředěnost!</p>
+
+        <!-- navigace; zde jako neuspořádaný seznam s odkazy na sekce stránky -->
+        <nav>
+            <ul class="menu">
+                <li>
+                    <a href="index.html">Info</a>
+                    <ul>
+                        <li><a href="index.html#sachy">O kroužku</a></li>
+                        <li><a href="index.html#aktivity">Naše aktivity</a></li>
+                        <li><a href="index.html#informace">Kdy a kde?</a></li>
+                        <li><a href="index.html#kontakt">Kontakt</a></li>
+                    </ul>
+                </li>
+                <li><a href="turnaj.html">Klubový turnaj</a></li>
+                <li><a href="novinky.html">Novinky z kroužku</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hlavní obsah stránky -->
+    <main>
+        <!-- Článek ve stránce. Identifikace značky id="sachy" je použita pro odkaz v navigaci -->
+        <article id="sachy">
+            <h2>Šachy pro každého</h2>
+            <p>
+                Baví tě přemýšlet, plánovat a hledat nejlepší řešení?
+                Přidej se k našemu školnímu šachovému kroužku!
+            </p>
+            <p>
+                Nezáleží na tom, jestli jsi zkušený hráč, nebo jsi šachy nikdy nehrál.
+                Naučíme tě základy hry a pomůžeme ti zlepšovat se.
+                Nudit se nebudou ani zkušení hráči.
+            </p>
+            <!-- <figure> obklopuje obrázek, nákres, diagram apod. -->
+            <figure>
+                <!-- Vložení obrázku do dokumentu. Zde je použit externí zdroj s odkazem. Alternativní text je definován jako prázdný, protože obrázek je pouze dekorativní. -->
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/ChessSet.jpg" alt="">
+                <!-- Popisek obrázku. Použitý obrázek je pod licencí Creative Commons 3, což znamená, že ho lze použít prakticky na cokoli, ale je nutné uvést autora -->
+                <figcaption>By <a href="https://en.wikipedia.org/wiki/User:Alight" class="extiw" title="en:User:Alight">Alan Light</a> - own work by the original uploader, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/20299">Link</a></figcaption>
+            </figure>
+        </article>
+
+        <!-- <section> obaluje část dokumentu, která tvoří celek. Na rozdíl od <article> ale nemá tento celek vlastní význam, pokud je vytržen z kontextu dokumentu. -->
+        <section id="aktivity">
+            <h2>Program kroužku</h2>
+            <!-- Neuspořádaný seznam. Na pořadí prvků v seznamu nezáleží. -->
+            <ul>
+                <li>Učíme se pravidla šachu.</li>
+                <li>Učíme se zahájení a koncovky.</li>
+                <li>Řešíme diagramy a studie, tj. šachové úlohy a hádanky.</li>
+                <li>Hrajeme přátelské partie.</li>
+                <li>Pořádáme školní šachové turnaje.</li>
+                <li>Připravujeme se na soutěže mezi školami.</li>
+            </ul>
+        </section>
+
+        <section id="informace">
+            <h2>Kdy a kde se scházíme?</h2>
+            <!-- Definiční seznam -->
+            <dl>
+                <!-- V seznamu se střídají značky <dt> pro termín a <dd> pro obsah. -->
+                <dt>Den</dt>
+                <dd>Každé úterý</dd>
+
+                <dt>Čas</dt>
+                <dd>14:30–16:00</dd>
+
+                <dt>Místo</dt>
+                <dd>Učebna tercie</dd>
+
+                <dt>Vybavení</dt>
+                <dd>Šachové soupravy a hodiny zapůjčí škola.</dd>
+
+                <dt>Cena</dt>
+                <dd>Účast v kroužku je zdarma.</dd>
+
+                <dt>Vedoucí</dt>
+                <dd><ul>
+                    <li>Lukáš Pulz (<a href="mailto:l.pulz@example.cz">e-mail</a>)</li>
+                    <li>Jana Kadlecová (<a href="mailto:j.kadlecova@example.cz">e-mail</a>)</li>
+                </ul></dd>
+            </dl>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontaktuj nás</h2>
+            <p>
+                Máš zájem o šachový kroužek nebo nějaký dotaz?
+                <a href="mailto:sachy@example.cz">Napiš nám e-mail</a> nebo se zeptej učitele ve škole.
+            </p>
+        </section>
+    </main>
+
+    <!-- Patička s e-mailovou adresou; typicky s copyright oznámením a uvedením správce stránky -->
+    <footer>
+        <div id="page-footer">
+            Šachový kroužek – Gymnázium Example
+            <address>
+                Kontakt na vedoucí kroužku:
+                <a href="mailto:sachy@example.cz">sachy@gympra.cz</a>
+            </address>
+            <small>&copy; 2027 Gymnázium Praha</small>
+        </div>
+    </footer>
+
+</body>
+</html>

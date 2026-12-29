@@ -1,0 +1,91 @@
+/* Pro boilerplate CSS použit GPT-6 Luna */
+/* Definice proměnných v kořenovém elementu */
+:root {
+    --sand: oklch(96% 0.045 85);
+    --ground: oklch(88% 0.06 75);
+    --green: oklch(48% 0.1 145);
+    --ink: oklch(28% 0.035 70);
+    --line: oklch(82% 0.025 75);
+}
+
+body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+body > header,
+body > main,
+body > footer {
+    max-width: 60rem;
+    margin-inline: auto;
+    padding: 1rem;
+    background: var(--sand);
+}
+
+#page-footer,
+nav {
+    padding: 0.75rem 1rem;
+    margin: 0 -1rem -1rem;
+    background: var(--green);
+    color: var(--sand);
+}
+
+nav > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Rozbalovací menu */
+nav .menu > li {position: relative;}
+nav .menu > li > ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    z-index: 1;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    margin: 0 -1rem;
+    min-width: 10rem;
+    background: var(--green);
+    list-style: none;
+}
+nav .menu > li:hover > ul,
+nav .menu > li:focus-within > ul {display: flex;}
+
+#page-footer a,
+nav a {
+    color: white;
+}
+
+.card {
+    margin-block: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    background: var(--sand);
+    box-shadow: 0 0.25rem 0.75rem oklch(25% 0.025 70 / 16%);
+}
+
+table {
+    border-collapse: collapse;
+    empty-cells: show;
+}
+
+th,
+td {
+    padding: 0.4rem;
+    border: 1px solid var(--line);
+}
+
+.diagonal {
+    background: oklch(84% 0.015 75);
+}
+
+/* Doplnění obsahu za termín v seznamu */
+dt::after {content: ":";}

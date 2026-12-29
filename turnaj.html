@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta name="description" content="Výsledky ukázkového turnaje šachového kroužku.">
+    <meta name="author" content="Lukáš Dolanský">
+    <title>Výsledky turnaje | Šachový kroužek</title>
+</head>
+<body>
+    <header>
+        <h1>Klubový turnaj</h1>
+        <!-- navigace; zde jako neuspořádaný seznam s odkazy na sekce stránky -->
+        <nav>
+            <ul class="menu">
+                <li>
+                    <a href="index.html">Info</a>
+                    <ul>
+                        <li><a href="index.html#sachy">O kroužku</a></li>
+                        <li><a href="index.html#aktivity">Naše aktivity</a></li>
+                        <li><a href="index.html#informace">Kdy a kde?</a></li>
+                        <li><a href="index.html#kontakt">Kontakt</a></li>
+                    </ul>
+                </li>
+                <li><a href="turnaj.html">Klubový turnaj</a></li>
+                <li><a href="novinky.html">Novinky z kroužku</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>
+                Pravidla turnaje
+            </h2>
+            <p>
+                Na kroužku hrajeme turnaj stylem "každý s každým".
+                Tempo je 10 minut + 5 sekund/tah pro jednoho hráče.
+            </p>
+        </article>
+        <article>
+            <h2>Vzájemné výsledky hráčů</h2>
+            <table>
+                <caption hidden>Průběžné výsledky</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Hráč</th>
+                        <th scope="col">Král Miroslav</th>
+                        <th scope="col">Karkulka</th>
+                        <th scope="col">Popelka</th>
+                        <th scope="col">Rumcajs</th>
+                        <th scope="col">Křemílek</th>
+                        <th scope="col">Vodník</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Král Miroslav</th>
+                        <td class="diagonal"></td>
+                        <td></td>
+                        <td>0</td>
+                        <td>1</td>
+                        <td>0,5</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Karkulka</th>
+                        <td></td>
+                        <td class="diagonal"></td>
+                        <td>0</td>
+                        <td>0,5</td>
+                        <td>0,5</td>
+                        <td>0,5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Popelka</th>
+                        <td>1</td>
+                        <td>1</td>
+                        <td class="diagonal"></td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Rumcajs</th>
+                        <td>0</td>
+                        <td>0,5</td>
+                        <td>1</td>
+                        <td class="diagonal"></td>
+                        <td></td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Křemílek</th>
+                        <td>0,5</td>
+                        <td>0,5</td>
+                        <td>1</td>
+                        <td></td>
+                        <td class="diagonal"></td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Vodník</th>
+                        <td>0</td>
+                        <td>0,5</td>
+                        <td></td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td class="diagonal"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </article>
+    </main>
+
+    <footer>
+        <p><a href="index.html">Zpět na stránku kroužku</a></p>
+        <div id="page-footer">
+        Šachový kroužek – Gymnázium Example
+            <address>
+                Kontakt na vedoucí kroužku:
+                <a href="mailto:sachy@example.cz">sachy@gympra.cz</a>
+            </address>
+            <small>&copy; 2027 Gymnázium Praha</small>
+        </div>
+    </footer>
+</body>
+</html>
